@@ -1,0 +1,14 @@
+{
+  "name": "multi-agent-research",
+  "version": "1.0.0",
+  "description": "Project 04 - Multi-Agent Research System",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/research.js",
+    "test": "npm run build && node --test dist/tests/research.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
