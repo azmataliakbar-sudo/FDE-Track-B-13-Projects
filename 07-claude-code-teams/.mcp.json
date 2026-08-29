@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "team-project-test": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "echo",
+        "MCP_PROJECT_TEST"
+      ],
+      "env": {}
+    },
+    "team-env-test": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "echo",
+        "MCP_ENV_TEST"
+      ],
+      "env": {
+        "TEAM_TEST_VALUE": "${TEAM_TEST_VALUE}"
+      }
+    }
+  }
+}
