@@ -1,0 +1,22 @@
+{
+  "findings": [
+    {
+      "file": "app/review-target.py",
+      "line": 4,
+      "title": "Hardcoded API key in source code",
+      "status": "accepted"
+    },
+    {
+      "file": "app/review-target.py",
+      "line": 18,
+      "title": "Division by zero when items list is empty",
+      "status": "accepted"
+    },
+    {
+      "file": "app/review-target.py",
+      "line": 34,
+      "title": "TypeError when user profile not found",
+      "status": "accepted"
+    }
+  ]
+}

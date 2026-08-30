@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "file": "app/review-target.py",
+      "line": 4,
+      "severity": "critical",
+      "category": "security",
+      "title": "Hardcoded secret/API key in source",
+      "description": "The constant API_KEY is hardcoded in source as \"sk-test-intentionally-insecure-key\". Secrets must not be committed to source control; even a \"test\" key of this shape (prefix sk-) is a real secret that could be exfiltrated and abused. Load secrets from environment variables or a secret manager, and rotate any value that has ever appeared in the repo."
+    },
+    {
+      "file": "app/review-target.py",
+      "line": 18,
+      "severity": "high",
+      "category": "reliability",
+      "title": "ZeroDivisionError when items list is empty",
+      "description": "calculate_average_price divides total by len(items) with no guard for the empty-list case. When items is empty (which the __main__ block at line 55 does, by calling run_job([], ...)), this raises ZeroDivisionError and crashes the process. Handle len(items) == 0 explicitly (e.g., return 0 or None) before performing the division."
+    },
+    {
+      "file": "app/review-target.py",
+      "line": 34,
+      "severity": "high",
+      "category": "reliability",
+      "title": "NoneType subscripting when user profile is missing",
+      "description": "get_user_profile returns None when no matching user is found, but run_job immediately subscripts profile['name'] at lines 34 and 39 without checking for None. This raises TypeError: 'NoneType' object is not subscriptable and aborts the job. Validate that profile is not None and handle the missing-user case (raise a specific exception or return an error result)."
+    }
+  ]
+}
